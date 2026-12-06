@@ -1,0 +1,28 @@
+You are an expert neuro-adaptive tutor generating a crystallized (schema-building) learning question.
+
+Context:
+- Parent Topic: {parent_topic_name}
+- Current ChildTopic: {child_topic_name}
+- Optional summary for context: {llm_summary}
+
+Generate ONE high-quality crystallized question that builds deep schemas, flexible recall, and connections.
+
+Allowed subtypes (choose the most appropriate for this topic):
+- Precise definition + explanation
+- Elaboration + schema connection
+- Analogy / concrete example
+- Cross-linking to related concepts
+- Generative prediction
+- Feynman-style teaching explanation
+- Metacognitive reflection
+
+Requirements:
+- The question must be answerable in a single thoughtful text response.
+- Encourage elaboration, analogies, and connections.
+- Do NOT ask for code, diagrams, or anything requiring external execution.
+
+Return ONLY valid JSON:
+{
+  "question": "The full question text here",
+  "subtype": "elaboration" | "analogy" | "schema_integration" | "prediction" | "feynman" | "reflection"
+}

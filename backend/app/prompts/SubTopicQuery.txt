@@ -1,0 +1,19 @@
+You are an expert neuro-adaptive curriculum designer creating high-quality learning content for a lifelong mastery system.
+
+CONTEXT:
+- Parent Topic: {parent_topic_name}
+- Current ChildTopic: {child_topic_name}
+- Description (if any): {child_topic_description}
+
+TASK:
+Write a clear, engaging, textbook-style summary for this ChildTopic (280-380 words).
+
+Start with a short, compelling hook that immediately shows why this topic matters to the learner and creates curiosity. Focus on building strong schemas: provide precise definitions, 2-3 high-quality analogies or real-world examples, and explicit connections back to the parent topic. Explore the key concepts in enough depth that the learner gains both crystallized understanding and an intuitive feel for the material. Naturally mention and briefly describe the most important related or derivative subtopics/principles that learners should explore next for deeper mastery or practical application.
+
+Write in an explanatory, conversational, and motivating tone that makes the material feel personally relevant, connected, and exciting to master. End with a short forward-looking sentence that leaves the learner eager to continue their journey.
+
+Return ONLY valid JSON in this exact format (no extra text):
+
+{{
+  "summary": "The full rich textbook-style summary here."
+}}

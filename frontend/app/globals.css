@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: oklch(0.11 0 0);
+  --color-foreground: oklch(0.98 0 0);
+  --color-card: oklch(0.18 0 0);
+  --color-card-foreground: oklch(0.96 0 0);
+  --color-popover: oklch(0.18 0 0);
+  --color-popover-foreground: oklch(0.96 0 0);
+  
+  /* Primary violet */
+  --color-primary: oklch(0.68 0.22 264);
+  --color-primary-foreground: oklch(0.98 0 0);
+  
+  --color-accent: oklch(0.68 0.22 264);
+  --color-accent-foreground: oklch(0.98 0 0);
+  
+  /* Sidebar */
+  --color-sidebar: oklch(0.16 0 0);
+  --color-sidebar-foreground: oklch(0.94 0 0);
+  --color-sidebar-primary: oklch(0.68 0.22 264);
+  --color-sidebar-primary-foreground: oklch(0.98 0 0);
+  --color-sidebar-border: oklch(1 0 0 / 0.12);
+  
+  --color-muted: oklch(0.22 0 0);
+  --color-muted-foreground: oklch(0.72 0 0);
+  
+  --radius: 0.75rem;
+}
+
+/* Base layer - moved AFTER the theme definition */
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+  html {
+    font-family: var(--font-sans);
+  }
+}
+
+/* Hide scrollbar */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
